@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this model or code, please cite the thesis."
+title: "Kuwait-FCHEV-IEMS: Kuwait-informed intelligent energy management for fuel cell hybrid electric vehicles"
+authors:
+  - family-names: Alasfour
+    given-names: Ghaneemah A.
+    affiliation: Abdullah Al Salem University, Kuwait
+version: 1.0-thesis
+date-released: 2026-12-13
+repository-code: https://github.com/GAlAsfour/Kuwait-FCHEV-IEMS
+license: MIT

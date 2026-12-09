@@ -1,0 +1,12 @@
+# MATLAB / Simulink
+*.slxc
+*.autosave
+*.asv
+slprj/
+*.mexmaci64
+*.mexa64
+# macOS
+.DS_Store
+# STM32CubeIDE build output
+firmware/**/Debug/
+firmware/**/Release/

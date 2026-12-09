@@ -1,0 +1,7 @@
+% Table: ablation at 45 C, SOC0 = 60 % -- Configuration & H2 sim (corr) & D_FC & dSOC
+Full IEMS & 276.5~g (272.3) & 0.0588 & +4.8~pp \\
+IEMS without Mode 3 (reactive off) & 279.5~g (273.2) & 0.0620 & +7.2~pp \\
+IEMS without Modes 3 and 5, T_fac=1 (no climate features) & 273.0~g (271.9) & 0.0623 & +1.4~pp \\
+Naive power-following (no EMS) & 304.8~g (287.4) & 0.0638 & +20.0~pp \\
+
+% Mode 5 on the 25->38 C ramp: with Mode 5 H2 242.7 g (corr 239.0), D_FC 0.0618, Mode-5 share 5.9 % | without Mode 5 H2 242.7 g (corr 238.9), D_FC 0.0590
